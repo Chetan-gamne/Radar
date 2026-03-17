@@ -3,6 +3,6 @@ database.yml
 schema.sql
 run.sh
 run.bat
-Radar
+Radar.exe
 .DS_Store
 *.code-workspace
